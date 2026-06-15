@@ -1,0 +1,3 @@
+# /api/.htaccess (or at the subdomain root for api.climagile.fr)
+RewriteEngine On
+RewriteRule ^(.*)$ http://localhost:3000/$1 [P,L]
